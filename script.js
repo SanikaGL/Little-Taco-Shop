@@ -1,7 +1,7 @@
 function getShopStatus() {
   const now = new Date();
   const day = now.getDay(); //0=Sunday,6=Saturday
-  const hour = now.getHours();
+  const hour = now.getHours();//to get cuurent hour detail
   
   let isOpen = false;
 
